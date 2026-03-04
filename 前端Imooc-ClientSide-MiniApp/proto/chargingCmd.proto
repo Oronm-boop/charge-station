@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+package imooc;
+
+//定义充电指令的消息类型
+message ChargingCmd {
+  string cmd = 1;
+}

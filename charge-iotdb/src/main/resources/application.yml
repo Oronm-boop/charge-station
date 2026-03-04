@@ -1,0 +1,7 @@
+iotdb:
+  username: root
+  password: root
+  ip: 192.168.71.11
+  port: 6667
+  #批量操作数量
+  maxSize: 200

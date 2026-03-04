@@ -1,0 +1,20 @@
+# MQTT客户端配置
+mqtt:
+  # MQTT服务器地址 (tcp://ip:端口)
+  host: tcp://192.168.71.11:1883
+#  host: tcp://192.168.1.107:1883
+  # 客户端ID
+  # 工厂模式id
+  client_id: imooc_charge_mqtt
+  # 发送主题
+  topic: charge/cmd
+  options:
+    # MQTT服务器用户名
+    # 项目emqx连接没有设用户名
+#    user_name: admin
+    # MQTT服务器密码
+    # 项目emqx连接没有设密码
+#    password: imooc2024
+    # 设置为false表示服务器会保留客户端的连接记录，
+    # 客户端重连之后能获取到服务器在客户端断开连接期间推送的消息
+    clean_session: false

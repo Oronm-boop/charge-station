@@ -1,0 +1,10 @@
+{
+	"scripts": {
+		"proto": "pbjs -t static-module -w es6 -o proto/proto.js proto/*.proto"
+	},
+	"dependencies": {
+		"mqtt": "^4.1.0",
+		"protobufjs": "^7.4.0",
+		"protobufjs-cli": "^1.1.3"
+	}
+}

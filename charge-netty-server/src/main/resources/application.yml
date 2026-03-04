@@ -1,0 +1,11 @@
+# SpringBoot 端口
+server:
+  port: 8085
+# SpringBoot 日志配置
+logging:
+  config: classpath:logback-spring.xml
+
+Netty:
+  server:
+    host: 127.0.0.1
+    port: 8989
